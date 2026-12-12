@@ -35,10 +35,10 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "searchindex-224f76cb.js";
+            window.path_to_searchindex_js = "searchindex-8ab94949.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="toc-894112ad.js"></script>
+        <script src="toc-528b6ad4.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -174,7 +174,50 @@
 
                 <div id="mdbook-content" class="content">
                     <main>
-                        
+                        <h1 id="stockmate"><a class="header" href="#stockmate">StockMate</a></h1>
+<p align="center">
+  <img src="images/logo.png" alt="StockMate logo" width="200">
+</p>
+
+<p align="center"><em>Inventory management that fits in your pocket.</em></p>
+
+<hr>
+<h2 id="what-is-stockmate"><a class="header" href="#what-is-stockmate">What is StockMate?</a></h2>
+<p>StockMate is an Android inventory-management app for small businesses and their employees. It replaces paper logbooks and complicated spreadsheets with a simple mobile app. Anyone can use it to keep stock records accurate, find items quickly, and see what needs restocking, wherever they are.</p>
+<p>The app is built to be easy to pick up, even for people with little technical experience. That way, keeping inventory up to date doesn’t depend on one person who knows the system.</p>
+<h2 id="demo-reel"><a class="header" href="#demo-reel">Demo Reel</a></h2>
+<p><a href="https://drive.google.com/file/d/1MWYhrAj5eOA0ByOVb7tkFRZRc5O6E6j5/view?usp=drive_link">▶ Watch the StockMate demo reel here!</a></p>
+<h2 id="key-features"><a class="header" href="#key-features">Key Features</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Feature</th><th>What it does</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="inventory-items.html">Inventory Item Management</a></td><td>Create, view, update, and remove items with details like code, category, supplier, and quantity.</td></tr>
+<tr><td><a href="inventory-search.html">Inventory Search</a></td><td>Find items instantly by name or item code.</td></tr>
+<tr><td><a href="inventory-filtering-sorting.html">Filtering and Sorting</a></td><td>Narrow the list by category, supplier, or low-stock status, and sort by name or quantity.</td></tr>
+<tr><td><a href="category-management.html">Category Management</a></td><td>Organize items into categories, with protection against deleting categories still in use.</td></tr>
+<tr><td><a href="suppliers.html">Item Supplier Information</a></td><td>Keep a list of suppliers and link each item to the supplier it comes from.</td></tr>
+<tr><td><a href="low-stock-management.html">Low-Stock Management</a></td><td>Set minimum stock levels and see at a glance which items need restocking.</td></tr>
+<tr><td><a href="inventory-summary.html">Inventory Summary</a></td><td>View a summary of stock levels and inventory information.</td></tr>
+<tr><td><a href="quantity-management.html">Inventory Quantity Management</a></td><td>Record stock coming in and going out so quantities stay accurate.</td></tr>
+<tr><td><a href="physical-inventory-count-and-reconciliation.html">Physical Count and Reconciliation</a></td><td>Compare physical counts against recorded stock and reconcile any differences.</td></tr>
+<tr><td><a href="movement-history.html">Inventory Movement History</a></td><td>Review every stock transaction, with date and time, for one item or across the whole inventory.</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="built-with"><a class="header" href="#built-with">Built With</a></h2>
+<ul>
+<li><strong>Platform:</strong> Android (Java), targeting API 34, minimum API 26</li>
+<li><strong>Architecture:</strong> Three-layer design (presentation, business logic, persistence) with MVC in the presentation layer</li>
+<li><strong>Persistence:</strong> SQLite, with a stub database for testing</li>
+<li><strong>Testing:</strong> JUnit and Mockito unit tests, SQLite integration tests, and Espresso acceptance tests</li>
+<li><strong>Collaboration:</strong> GitLab merge requests, code reviews, and issue boards</li>
+</ul>
+<h2 id="project-info"><a class="header" href="#project-info">Project Info</a></h2>
+<p>StockMate was developed over three iterations by Group 5 (A03-G05) for COMP 3350 in Fall 2026. Meet the people behind it on the <a href="team.html">Team &amp; Contributions</a> page.</p>
+
                     </main>
 
                     <nav class="nav-wrapper" aria-label="Page navigation">
@@ -204,22 +247,6 @@
         <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
         <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
 
-        <!-- Livereload script (if served using the cli tool) -->
-        <script>
-            const wsProtocol = location.protocol === 'https:' ? 'wss:' : 'ws:';
-            const wsAddress = wsProtocol + "//" + location.host + "/" + "__livereload";
-            const socket = new WebSocket(wsAddress);
-            socket.onmessage = function (event) {
-                if (event.data === "reload") {
-                    socket.close();
-                    location.reload();
-                }
-            };
-
-            window.onbeforeunload = function() {
-                socket.close();
-            }
-        </script>
 
 
         <script>

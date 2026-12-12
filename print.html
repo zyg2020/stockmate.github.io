@@ -36,10 +36,10 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "searchindex-224f76cb.js";
+            window.path_to_searchindex_js = "searchindex-8ab94949.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="toc-894112ad.js"></script>
+        <script src="toc-528b6ad4.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -175,9 +175,51 @@
 
                 <div id="mdbook-content" class="content">
                     <main>
-                        <h1 id="overview"><a href="#overview" class="header">Overview</a></h1>
+                        <h1 id="stockmate"><a class="header" href="#stockmate">StockMate</a></h1>
+<p align="center">
+  <img src="images/logo.png" alt="StockMate logo" width="200">
+</p>
+
+<p align="center"><em>Inventory management that fits in your pocket.</em></p>
+
+<hr>
+<h2 id="what-is-stockmate"><a class="header" href="#what-is-stockmate">What is StockMate?</a></h2>
+<p>StockMate is an Android inventory-management app for small businesses and their employees. It replaces paper logbooks and complicated spreadsheets with a simple mobile app. Anyone can use it to keep stock records accurate, find items quickly, and see what needs restocking, wherever they are.</p>
+<p>The app is built to be easy to pick up, even for people with little technical experience. That way, keeping inventory up to date doesn’t depend on one person who knows the system.</p>
+<h2 id="demo-reel"><a class="header" href="#demo-reel">Demo Reel</a></h2>
+<p><a href="https://drive.google.com/file/d/1MWYhrAj5eOA0ByOVb7tkFRZRc5O6E6j5/view?usp=drive_link">▶ Watch the StockMate demo reel here!</a></p>
+<h2 id="key-features"><a class="header" href="#key-features">Key Features</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Feature</th><th>What it does</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="#inventory-item-management">Inventory Item Management</a></td><td>Create, view, update, and remove items with details like code, category, supplier, and quantity.</td></tr>
+<tr><td><a href="#inventory-search">Inventory Search</a></td><td>Find items instantly by name or item code.</td></tr>
+<tr><td><a href="#inventory-filtering-and-sorting">Filtering and Sorting</a></td><td>Narrow the list by category, supplier, or low-stock status, and sort by name or quantity.</td></tr>
+<tr><td><a href="#category-management">Category Management</a></td><td>Organize items into categories, with protection against deleting categories still in use.</td></tr>
+<tr><td><a href="#item-supplier-information">Item Supplier Information</a></td><td>Keep a list of suppliers and link each item to the supplier it comes from.</td></tr>
+<tr><td><a href="#low-stock-management">Low-Stock Management</a></td><td>Set minimum stock levels and see at a glance which items need restocking.</td></tr>
+<tr><td><a href="#inventory-summary">Inventory Summary</a></td><td>View a summary of stock levels and inventory information.</td></tr>
+<tr><td><a href="#inventory-quantity-management">Inventory Quantity Management</a></td><td>Record stock coming in and going out so quantities stay accurate.</td></tr>
+<tr><td><a href="#physical-inventory-count-and-reconciliation">Physical Count and Reconciliation</a></td><td>Compare physical counts against recorded stock and reconcile any differences.</td></tr>
+<tr><td><a href="#inventory-movement-history">Inventory Movement History</a></td><td>Review every stock transaction, with date and time, for one item or across the whole inventory.</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="built-with"><a class="header" href="#built-with">Built With</a></h2>
+<ul>
+<li><strong>Platform:</strong> Android (Java), targeting API 34, minimum API 26</li>
+<li><strong>Architecture:</strong> Three-layer design (presentation, business logic, persistence) with MVC in the presentation layer</li>
+<li><strong>Persistence:</strong> SQLite, with a stub database for testing</li>
+<li><strong>Testing:</strong> JUnit and Mockito unit tests, SQLite integration tests, and Espresso acceptance tests</li>
+<li><strong>Collaboration:</strong> GitLab merge requests, code reviews, and issue boards</li>
+</ul>
+<h2 id="project-info"><a class="header" href="#project-info">Project Info</a></h2>
+<p>StockMate was developed over three iterations by Group 5 (A03-G05) for COMP 3350 in Fall 2026. Meet the people behind it on the <a href="#team--contributions">Team &amp; Contributions</a> page.</p>
 <div style="break-before: page; page-break-before: always;"></div>
-<h1 id="stockmate-vision-statement"><a class="header" href="#stockmate-vision-statement">StockMate Vision Statement</a></h1>
+<h1 id="vision-statement"><a class="header" href="#vision-statement">Vision Statement</a></h1>
 <p>StockMate is a mobile application that helps overwhelmed small businesses and their employees keep and manage accurate records of their inventory and quickly identify items that need attention or restocking.</p>
 <p>Instead of having to physically write down what items are still in stock or having to manage very large and complicated spreadsheets, StockMate will simplify the tracking process and allow small-business owners or their employees to easily manage their inventory levels and keep track of what items need replacement.</p>
 <p>StockMate will help users easily manage their inventory by allowing them to create, view, update, and remove inventory items, as well as maintain basic information for items anywhere. This information can include details such as an item’s name, quantity, category, supplier, and minimum stock level, giving users a clear and organized record of what they currently have. Users will no longer be limited by having to physically be in an office with a computer or write down inventory levels on paper. They will be able to access the app on the go at any time they choose. Users will also be able to record stock received and removed, keeping the quantity levels of items in stock accurate.</p>
@@ -193,6 +235,9 @@
 <li><a href="#inventory-filtering-and-sorting">Inventory Filtering and Sorting</a></li>
 <li><a href="#item-supplier-information">Item Supplier Information</a></li>
 <li><a href="#category-management">Category Management</a></li>
+<li><a href="#inventory-quantity-management">Inventory Quantity Management</a></li>
+<li><a href="#physical-inventory-count-and-reconciliation">Physical Inventory Count and Reconciliation</a></li>
+<li><a href="#inventory-movement-history">Inventory Movement History</a></li>
 </ul>
 <div style="break-before: page; page-break-before: always;"></div>
 <h1 id="inventory-item-management"><a class="header" href="#inventory-item-management">Inventory Item Management</a></h1>
@@ -426,6 +471,115 @@
     Your browser does not support HTML video.
 </video>
 <div style="break-before: page; page-break-before: always;"></div>
+<h1 id="low-stock-management"><a class="header" href="#low-stock-management">Low Stock Management</a></h1>
+<p>Configure custom low-stock thresholds and monitor real-time restock alerts.</p>
+<h2 id="feature-overview-6"><a class="header" href="#feature-overview-6">Feature Overview</a></h2>
+<p>Small business owners need to prevent stockouts and ensure popular items do not run out unexpectedly. Different products require different safety stock levels based on supplier lead times and customer demand. The Low Stock Management feature allows users to configure custom minimum stock thresholds for each item and displays prominent visual alerts when inventory falls to critical levels.</p>
+<p><strong>Goal:</strong> To help small business owners identify items needing replenishment by enabling demand-based low-stock threshold configuration and automated alerts.</p>
+<hr>
+<h2 id="1-configure-custom-low-stock-thresholds"><a class="header" href="#1-configure-custom-low-stock-thresholds">1. Configure Custom Low-Stock Thresholds</a></h2>
+<p><strong>User Story:</strong> As a small business owner, I want to be able to change how many items it takes for an item to be considered as low in stock, so that I can change low stock levels by demand.</p>
+<h3 id="adjust-low-stock-threshold"><a class="header" href="#adjust-low-stock-threshold">Adjust Low-Stock Threshold</a></h3>
+<p>Users can open the editor for any existing inventory item and update its <strong>Low stock threshold</strong> field to any non-negative integer (from <code>0</code> to <code>999,999,999</code>). The application validates that the threshold is non-negative and persists the updated threshold in the database.</p>
+<p>When product demand increases or supplier lead times lengthen, business owners can raise an item’s threshold so the system alerts them earlier.</p>
+<video controls="" preload="metadata" width="320">
+    <source src="videos/Set_Low_Stock_Threshold.webm" type="video/webm">
+</video>
+<hr>
+<h2 id="2-low-stock-alert-notifications"><a class="header" href="#2-low-stock-alert-notifications">2. Low-Stock Alert Notifications</a></h2>
+<p><strong>User Story:</strong> As a small business owner, I want to be notified when items are currently low in stock so I can resupply them when needed.</p>
+<h3 id="visual-restock-alerts"><a class="header" href="#visual-restock-alerts">Visual Restock Alerts</a></h3>
+<p>Whenever an item’s current quantity falls at or below its configured low-stock threshold ($0 &lt; \text{quantity} \le \text{threshold}$), StockMate automatically displays a prominent low-stock alert warning:</p>
+<p>$$\text{“Low stock alert: Quantity (X) is below threshold (Y)”}$$</p>
+<p>These warning banners are displayed in clear red text across the inventory list view, allowing users to immediately spot items that require replenishment.</p>
+<video controls="" preload="metadata" width="320">
+    <source src="videos/filter_low_stock.webm" type="video/webm">
+</video>
+<div style="break-before: page; page-break-before: always;"></div>
+<h1 id="inventory-quantity-management"><a class="header" href="#inventory-quantity-management">Inventory Quantity Management</a></h1>
+<p>Record stock received, used, damaged, or removed to keep item quantities accurate.</p>
+<h2 id="feature-overview-7"><a class="header" href="#feature-overview-7">Feature Overview</a></h2>
+<p>A small business owner needs to know how much of each item is in stock. Stock goes up when deliveries arrive and goes down when items are sold, used, or damaged. If these changes are not recorded, the quantities on hand quickly become inaccurate, leading to missed restocks or selling items that are no longer available. This feature lets users record every stock change as a transaction, so each item’s quantity stays accurate and its history shows why the quantity changed.</p>
+<p><strong>Goal:</strong> To help small business owners keep accurate stock quantities by recording every change to an item’s stock.</p>
+<h2 id="1-record-stock-received"><a class="header" href="#1-record-stock-received">1. Record Stock Received</a></h2>
+<p><strong>User Story:</strong> As a small business owner, I want to be able to record the amount of stock received so that the system stays accurate. (High, 1 day)</p>
+<h3 id="enter-starting-stock"><a class="header" href="#enter-starting-stock">Enter Starting Stock</a></h3>
+<p>When creating a new inventory item, users can enter a starting quantity from 0 to 999,999,999. The starting quantity is saved as an “Opening stock” transaction with the current date and time, so it appears as the first entry in the item’s transaction history.</p>
+<video controls="" preload="metadata" width="320">
+    <source src="videos/create_item_starting_quantity.webm" type="video/webm">
+</video>
+<h3 id="record-a-purchase"><a class="header" href="#record-a-purchase">Record a Purchase</a></h3>
+<p>Users open an existing item, tap <strong>Adjust stock</strong>, choose <strong>Purchase (add stock)</strong>, and enter the amount received. They can add a description if they want. Saving the transaction increases the item’s current quantity and adds the purchase to its transaction history with the current date and time.</p>
+<video controls="" preload="metadata" width="320">
+    <source src="videos/record_stock_received.webm" type="video/webm">
+</video>
+<h3 id="maximum-stock-validation"><a class="header" href="#maximum-stock-validation">Maximum Stock Validation</a></h3>
+<p>An item’s stock cannot go above 999,999,999. If a purchase would push the quantity past this limit, the application rejects the transaction and displays an error message, keeping stock values valid.</p>
+<video controls="" preload="metadata" width="320">
+    <source src="videos/record_stock_above_maximum.webm" type="video/webm">
+</video>
+<hr>
+<h2 id="2-record-stock-used"><a class="header" href="#2-record-stock-used">2. Record Stock Used</a></h2>
+<p><strong>User Story:</strong> As a small business owner, I want to be able to record the amount of stock used, damaged or removed so that the system stays accurate. (High, 1 day)</p>
+<h3 id="record-a-sale"><a class="header" href="#record-a-sale">Record a Sale</a></h3>
+<p>Users choose <strong>Sale (remove stock)</strong> on the Adjust Stock screen and enter the amount sold or used. Saving the transaction reduces the item’s current quantity and records the sale in its transaction history.</p>
+<video controls="" preload="metadata" width="320">
+    <source src="videos/record_stock_sold.webm" type="video/webm">
+</video>
+<h3 id="record-damaged-stock"><a class="header" href="#record-damaged-stock">Record Damaged Stock</a></h3>
+<p>Users choose <strong>Damages (remove stock)</strong>, enter the amount, and can describe what happened. Saving the transaction removes the damaged units from the current quantity. The history shows them as damages, not sales, so the owner can tell the two apart.</p>
+<video controls="" preload="metadata" width="320">
+    <source src="videos/record_damaged_stock.webm" type="video/webm">
+</video>
+<h3 id="insufficient-stock-validation"><a class="header" href="#insufficient-stock-validation">Insufficient Stock Validation</a></h3>
+<p>Users cannot remove more stock than is available. If a sale or damage amount is greater than the current quantity, the application rejects the transaction and displays “Not enough stock is available.” This prevents negative stock levels.</p>
+<video controls="" preload="metadata" width="320">
+    <source src="videos/record_sale_insufficient_stock.webm" type="video/webm">
+</video><div style="break-before: page; page-break-before: always;"></div>
+<h1 id="physical-inventory-count-and-reconciliation"><a class="header" href="#physical-inventory-count-and-reconciliation">Physical Inventory Count and Reconciliation</a></h1>
+<p>Compare physical inventory counts with recorded stock quantities and reconcile any discrepancies.</p>
+<h2 id="feature-overview-8"><a class="header" href="#feature-overview-8">Feature Overview</a></h2>
+<p>A small business owner may find that the actual quantity of an inventory item differs from the recorded quantity due to unrecorded sales, damaged products, or human error. StockMate allows users to compare physical inventory counts with recorded quantities and reconcile discrepancies to maintain accurate inventory records.</p>
+<p><strong>Goal:</strong> To help small business owners maintain accurate inventory records and ensure recorded stock quantities reflect actual stock levels.</p>
+<h2 id="1-compare-physical-and-recorded-inventory-counts"><a class="header" href="#1-compare-physical-and-recorded-inventory-counts">1. Compare Physical and Recorded Inventory Counts</a></h2>
+<p><strong>User Story:</strong> As a small business owner, I want to compare the physical inventory count with the recorded quantity so that I can identify inventory discrepancies.</p>
+<h3 id="compare-inventory-counts"><a class="header" href="#compare-inventory-counts">Compare Inventory Counts</a></h3>
+<p>Users can enter the physical count of an inventory item. The application compares it with the recorded quantity and displays whether the quantities match or if there is a shortage or surplus.</p>
+<video controls="" preload="metadata" width="320">
+    <source src="videos/compare_with_physical.webm" type="video/webm">
+</video>
+<hr>
+<h2 id="2-reconcile-inventory-discrepancies"><a class="header" href="#2-reconcile-inventory-discrepancies">2. Reconcile Inventory Discrepancies</a></h2>
+<p><strong>User Story:</strong> As a small business owner, I want to reconcile inventory discrepancies so that the recorded stock quantity matches the actual stock quantity.</p>
+<h3 id="reconcile-stock-shortage"><a class="header" href="#reconcile-stock-shortage">Reconcile Stock Shortage</a></h3>
+<p>When the physical count is lower than the recorded quantity, users can reconcile the discrepancy by reducing the recorded stock quantity.</p>
+<video controls="" preload="metadata" width="320">
+    <source src="videos/reconcile_out_physical_low.webm" type="video/webm">
+</video>
+<h3 id="reconcile-stock-surplus"><a class="header" href="#reconcile-stock-surplus">Reconcile Stock Surplus</a></h3>
+<p>When the physical count is higher than the recorded quantity, users can reconcile the discrepancy by increasing the recorded stock quantity.</p>
+<video controls="" preload="metadata" width="320">
+    <source src="videos/reconcile_int_physical_high.webm" type="video/webm">
+</video>
+<h3 id="matching-inventory-counts"><a class="header" href="#matching-inventory-counts">Matching Inventory Counts</a></h3>
+<p>When the physical count matches the recorded quantity, the application displays a matching message. No stock adjustment is required.</p>
+<video controls="" preload="metadata" width="320">
+    <source src="videos/matching_message_when_physical_same.webm" type="video/webm">
+</video>
+<p>All reconciliation adjustments are recorded in the item’s transaction history.</p>
+<div style="break-before: page; page-break-before: always;"></div>
+<h1 id="inventory-movement-history"><a class="header" href="#inventory-movement-history">Inventory Movement History</a></h1>
+<p>Review how and when inventory quantities have changed.</p>
+<h2 id="feature-overview-9"><a class="header" href="#feature-overview-9">Feature Overview</a></h2>
+<p>A small business owner may want to review the movement history of an inventory item to see how its quantity has changed over time. The history records stock increases and decreases, such as items being added or removed, along with when the changes occurred. This feature brings every stock movement into a single list, so users can review inventory activity without opening each item one at a time.</p>
+<p><strong>Goal:</strong> To allow small business owners to track inventory quantity changes and understand when and how the stock of each item has changed.</p>
+<h2 id="1-view-movement-history"><a class="header" href="#1-view-movement-history">1. View Movement History</a></h2>
+<p><strong>User Story:</strong> As a small business owner, I want to be able to view my inventory items movement records, so that I can understand how and when its quantities changed. (Low, 1 day)</p>
+<h3 id="browse-all-stock-movements"><a class="header" href="#browse-all-stock-movements">Browse All Stock Movements</a></h3>
+<p>Users can tap <strong>Inventory Movement History</strong> on the home screen to see every stock transaction across all items, newest first. Each entry shows the item’s name and code, the transaction type and quantity, the date and time it was recorded, and its description. Purchases, sales, damages, opening stock, and reconciliation adjustments all appear in the same list, so users can follow every change to their inventory in order.</p>
+<video controls="" preload="metadata" width="320">
+    <source src="videos/view_movement_history.webm" type="video/webm">
+</video><div style="break-before: page; page-break-before: always;"></div>
 <h1 id="team--contributions"><a class="header" href="#team--contributions">Team &amp; Contributions</a></h1>
 <h2 id="yange-zhu"><a class="header" href="#yange-zhu">Yange Zhu</a></h2>
 <h3 id="contributions"><a class="header" href="#contributions">Contributions</a></h3>
@@ -485,6 +639,50 @@
 <li>Espresso UI and acceptance testing</li>
 <li>Collaborative Git workflows using focused branches, merge requests, rebasing, review, and integration</li>
 </ul>
+<h2 id="andros-dhemba"><a class="header" href="#andros-dhemba">Andros Dhemba</a></h2>
+<h3 id="contributions-3"><a class="header" href="#contributions-3">Contributions</a></h3>
+<ul>
+<li>Set up the Android Studio project, wrote the contributor guide, and updated the architecture documentation.</li>
+<li>Implemented the domain objects and business logic for inventory quantity management and contributed to the Android screen for recording purchases, sales, and damaged stock.</li>
+<li>Separated stock transaction history from inventory-item persistence and implemented SQLite storage for stock transactions.</li>
+<li>Implemented category creation and item-to-category assignment across the Android interface, business logic, and persistence layers. Built the category persistence interface, in-memory stub, and SQLite implementation.</li>
+<li>Built Inventory Movement History using MVC. The screen opens from Home and shows transactions across all inventory items, newest first.</li>
+<li>Added stock-quantity validation and fixed an integer overflow that could cause Inventory Summary to report incorrect totals for large inventories.</li>
+<li>Wrote unit tests for category creation, item-to-category assignment, and movement history, along with SQLite integration tests for categories and stock transactions.</li>
+<li>Wrote Espresso acceptance tests to verify that movements appear newest first across items and that a newly recorded stock adjustment appears in history.</li>
+<li>Built the mdBook website’s initial structure and navigation, contributed to code reviews and feature demonstrations, and worked on the demo reel.</li>
+</ul>
+<h3 id="technical-skills-gained-3"><a class="header" href="#technical-skills-gained-3">Technical Skills Gained</a></h3>
+<ul>
+<li>Android application development in Java, including form validation and transaction-history views.</li>
+<li>Layered architecture and Model–View–Controller (MVC) design to separate presentation, business logic, and persistence.</li>
+<li>SQLite data modelling and persistence, including implementing a shared interface for in-memory and database storage.</li>
+<li>Unit testing with JUnit and Mockito, SQLite integration testing, and Android UI acceptance testing with Espresso.</li>
+<li>Refactoring guided by SOLID principles, the Principle of Least Astonishment, and code-smell analysis.</li>
+<li>Technical documentation and static-site development with mdBook.</li>
+<li>Collaborative development with GitLab branches, merge requests, code reviews, and issue tracking.</li>
+</ul>
+<h2 id="panashe-chiwuyu"><a class="header" href="#panashe-chiwuyu">Panashe Chiwuyu</a></h2>
+<h3 id="contributions-4"><a class="header" href="#contributions-4">Contributions</a></h3>
+<ul>
+<li>Wrote the Vision Statement for the project</li>
+<li>Implemented the domain model objects and business logic for the low stock management feature</li>
+<li>Implemented the presentation layer for the low stock management feature</li>
+<li>Implemented the domain model objects and business logic for the summary feature</li>
+<li>Implemented the presentation layer for the summary feature</li>
+<li>Implemented the presentation for the the reconciliation feature using MVC</li>
+<li>Wrote the README for the project</li>
+</ul>
+<h2 id="technical-skills-gained-4"><a class="header" href="#technical-skills-gained-4">Technical Skills Gained</a></h2>
+<ul>
+<li>Android application development in Java including implementing the views for apps</li>
+<li>Layered architecture and MVC design.</li>
+<li>Code refactoring to improve readability, maintainability, and separation of concerns.</li>
+<li>Unit, integration, and system testing using JUnit, Mockito, and Espresso.</li>
+<li>Participated code reviews, documentation, feature demonstrations, and the mdBook website.</li>
+<li>Effective communication between teammates in addressing any issues and concerns</li>
+<li>Better time management skills and documentation</li>
+</ul>
 <div style="break-before: page; page-break-before: always;"></div>
 <h1 id="development-postmortem"><a class="header" href="#development-postmortem">Development Postmortem</a></h1>
 <p>StockMate began with the goal of helping small-business owners manage inventory without relying on paper records or complicated spreadsheets. Across three iterations, we turned that vision into an Android application and learned how important planning, communication, design, and testing are to delivering a complete product.</p>
@@ -538,22 +736,6 @@
         <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
         <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
 
-        <!-- Livereload script (if served using the cli tool) -->
-        <script>
-            const wsProtocol = location.protocol === 'https:' ? 'wss:' : 'ws:';
-            const wsAddress = wsProtocol + "//" + location.host + "/" + "__livereload";
-            const socket = new WebSocket(wsAddress);
-            socket.onmessage = function (event) {
-                if (event.data === "reload") {
-                    socket.close();
-                    location.reload();
-                }
-            };
-
-            window.onbeforeunload = function() {
-                socket.close();
-            }
-        </script>
 
 
         <script>
